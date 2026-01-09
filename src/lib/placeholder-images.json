@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo-icon",
+      "description": "CluckTrack logo icon, a stylized chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1760379614532-cedca7de2ccd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGlja2VuJTIwbG9nb3xlbnwwfHx8fDE3Njc5NTExMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken logo"
+    },
+    {
+      "id": "empty-coop",
+      "description": "Illustration of an empty chicken coop",
+      "imageUrl": "https://images.unsplash.com/photo-1544032103-937719dfe8cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlja2VuJTIwY29vcHxlbnwwfHx8fDE3Njc5NTExMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken coop"
+    }
+  ]
 }
